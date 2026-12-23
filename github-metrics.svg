@@ -279,8 +279,8 @@
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge all">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="103.16907514450868 329"/>
-                                    <text x="60" y="50" dominant-baseline="central">1302</text>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="103.2483140655106 329"/>
+                                    <text x="60" y="50" dominant-baseline="central">1303</text>
                                     <text x="60" y="80" dominant-baseline="central" class="secondary">/4152</text>
                                 </svg>
                                 <span class="title">All</span>
@@ -306,8 +306,8 @@
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge hard">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="80.93924302788845 329"/>
-                                    <text x="60" y="50" dominant-baseline="central">247</text>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="81.26693227091634 329"/>
+                                    <text x="60" y="50" dominant-baseline="central">248</text>
                                     <text x="60" y="80" dominant-baseline="central" class="secondary">/1004</text>
                                 </svg>
                                 <span class="title">Hard</span>
@@ -375,7 +375,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 23 Dec 2026, 13:31:12 (timezone Asia/Seoul) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 24 Dec 2026, 03:34:16 (timezone Asia/Seoul) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
